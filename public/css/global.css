@@ -1,0 +1,135 @@
+/* Login-page custome css */
+.addtask_input  input:focus, .addtask_input  input:focus-visible, .addtask_input  input:focus-within{ box-shadow: none;border: none;}
+._image_section{
+    background-image:url(../asstes/Image/login-cover.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* ._login_screen h1{font-family:'Outfit', ui-sans-serif, system-ui, sans-serif;} */
+
+._login_form{
+    border-radius: 8px;
+    background:  rgba(255, 255, 255, 0.60);
+    backdrop-filter: blur(10px);
+}
+.custome-input-design{
+    display: flex;
+    height: 40px;
+    padding: var(--Button-vertical-padding, 8px) 8px var(--Button-vertical-padding, 8px) 12px;
+    align-items: center;
+    gap: var(--Button-gap, 12px);
+    align-self: stretch;
+    border-radius: 8px;
+    border: 1px solid var(--Gray-300, #D2D1D1);
+    background: var(--Container-Background, rgba(255, 255, 255, 0.60));
+
+    /* Blur/20 */
+    backdrop-filter: blur(10px);
+}
+.custome-input-design::placeholder{
+    color: var(--Primary-1, #747474);
+    font-family:'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px; /* 142.857% */
+    letter-spacing: 0.5px;
+}
+
+.custome-button{
+    display: flex;
+    height: 40px;
+    padding: var(--Button-vertical-padding, 6px) var(--Button-horizontal-padding, 8px);
+    justify-content: center;
+    align-items: center;
+    gap: var(--Button-gap, 8px);
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: var(--Button-corner-radius, 8px);
+    border: 1px solid var(--Container-border, rgba(255, 255, 255, 0.50));
+    background: linear-gradient(217deg, rgba(0, 78, 224, 0.2) 0.99%, #007be0 78.61%);
+    box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.05), 0 4px 4px 0 rgba(0, 0, 0, 0.05), 0 10px 10px 0 rgba(0, 0, 0, 0.10);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    font-family:'Outfit', ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight:400;
+    line-height: 20px; /* 142.857% */
+}
+.outline-button{
+    display: flex;
+    height: 40px;
+    padding: var(--Button-vertical-padding, 6px) var(--Button-horizontal-padding, 16px);
+    justify-content: center;
+    align-items: center;
+    gap: var(--Button-gap, 8px);
+    flex-shrink: 0;
+    align-self: stretch;
+    border: 1px solid var(--Container-border, rgba(255, 255, 255, 0.50));
+    border-radius: var(--Button-corner-radius, 8px);
+    background: var(--Glass, linear-gradient(180deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.02) 100%));
+    /* Drop shadow */
+    box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.05), 0 4px 4px 0 rgba(0, 0, 0, 0.05), 0 10px 10px 0 rgba(0, 0, 0, 0.10);
+    backdrop-filter: blur(10px);
+    color: #000;
+    font-family:'Outfit', ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 142.857% */
+}
+.custome-button:hover{
+    background: #007be0;
+}
+.custome-buton-filter{
+    height: 25px; padding: 0 8px;
+} 
+
+.main-background{
+    border-image-source: linear-gradient(105.72deg, rgba(255, 255, 255, 0.5) 7.82%, rgba(255, 255, 255, 0.1) 90.31%);
+    margin: calc(108px - 90px) 0;
+    padding: 24px 0px;
+    min-height: 90vh;
+    /* height: 100%; */
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.50);
+    background: rgba(239, 239, 239, 0.80);
+    backdrop-filter: blur(6px);
+}
+
+.SeparatorRow {
+    text-align: center;
+    align-items: center;
+    display: flex;
+}
+.SeparatorRow-horizontalLine {
+    border-top: 1px solid var(--color-border);
+    flex: auto;
+    min-width: 1px;
+    margin-top: 8px;
+    padding-top: 8px;
+}
+.TypographyPresentation--medium.TypographyPresentation {
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--color-text-weak);
+    background: #fff;
+    margin: 0 8px;
+}
+._logosection a h1{
+    font-family:'Outfit', ui-sans-serif, system-ui, sans-serif;
+}
+._stat_content h2{
+        font-family:'Outfit', ui-sans-serif, system-ui, sans-serif;
+        line-height:1.1;
+}
+._stat_content small{
+    font-family: var(--font-sans);
+    color: #4E4E4E;
+    letter-spacing:0.5px;
+}
+
+/* ._list_view:la */
+.list-view-inner:last-child ._list-header {border: none;}
